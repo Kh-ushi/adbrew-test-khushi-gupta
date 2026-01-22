@@ -1,0 +1,50 @@
+.todo-item {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 10px;
+  background-color: #fff;
+}
+
+.todo-item strong {
+  font-size: 15px;
+}
+
+.todo-item p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.todo-actions {
+  margin-top: 8px;
+  display: flex;
+  gap: 10px;
+}
+
+.todo-actions button {
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  color: #444;
+}
+
+.todo-actions button:hover {
+  color: #000;
+}
+
+
+.todo-item input,
+.todo-item textarea {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.todo-item textarea {
+  resize: vertical;
+}
